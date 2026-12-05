@@ -1,0 +1,1 @@
+CREATE INDEX attendance_student_owner_idx ON public.attendance(student_id,teacher_id); CREATE INDEX fees_student_owner_idx ON public.fees(student_id,teacher_id); CREATE INDEX marks_exam_owner_idx ON public.marks(exam_id,teacher_id); CREATE INDEX marks_student_owner_idx ON public.marks(student_id,teacher_id); CREATE INDEX profiles_plan_idx ON public.profiles(plan_id);
