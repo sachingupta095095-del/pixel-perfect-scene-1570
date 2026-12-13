@@ -15,6 +15,13 @@
       "when": 1796486947613,
       "tag": "0001_classmate_relation_indexes",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797190721090,
+      "tag": "0002_restrict_profile_trigger",
+      "breakpoints": true
     }
   ]
 }

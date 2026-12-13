@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## ClassMate architecture
+
+- Use TanStack Start route files for each screen, with teacher-only pages under the client-gated `_authenticated` layout; this prevents SSR from treating browser-held sessions as missing.
+- Keep authenticated reads and validated writes in `src/lib/classmate/data.functions.ts` and query options shared across teacher pages; server authorization and row-level security remain authoritative.
+- Store separate relational teacher-owned entities with composite ownership foreign keys and database validation triggers; browser controls alone cannot enforce limits or cross-teacher isolation.
+- Keep demo records separate from persisted teacher records and explicitly labeled; real dashboards must calculate all figures from the authenticated workspace.
+- Keep styling and visual tokens in `src/styles.css`, with shared buttons and Lucide controls; this keeps the dashboard consistent across screens.
